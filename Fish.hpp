@@ -11,11 +11,11 @@ class Fish {
     int weight_;
 
   public:
-    explicit Fish(const std::string &name, int cost, int weight);
+    explicit Fish(const std::string &name, int weight);
     virtual ~Fish() = default;
     virtual std::string getRarity() const;
     std::string getName() const;
-    int getCost() const;
+    virtual int getCost() const;
     int getWeight() const;
     virtual std::string getInfo() const;
 };
