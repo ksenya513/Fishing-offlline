@@ -7,11 +7,11 @@ std::string RareFish::getRarity() const { return "rare"; }
 int RareFish::getCost() const { return weight_; }
 
 std::string RareFish::getInfo() const {
-    if (name_ == "™ãª ") {
-        return "     \n  (  )______\n<(o====________><\n\n" + name_ + "\nà¥¤ª®áâì: < à¥¤ª ï >" + "\n¢¥á: " + std::to_string(weight_) +
-               "\næ¥­ : " + std::to_string(getCost());
+    if (name_ == "ï¿½ãª ") {
+        return "     \n  (  )______\n<(o====________><\n\n" + name_ + "\nà¥¤ï¿½ï¿½ï¿½ï¿½ï¿½: < à¥¤ï¿½ï¿½ï¿½ >" + "\nï¿½ï¿½ï¿½: " + std::to_string(weight_) +
+               "\næ¥­ï¿½: " + std::to_string(getCost());
     } else {
-        return "   \\    .-.\n >< ( o (  )\n   /    `-'\n\n" + name_ + "\nà¥¤ª®áâì: < à¥¤ª ï >" + "\n¢¥á: " + std::to_string(weight_) +
-               "\næ¥­ : " + std::to_string(getCost());
+        return "   \\    .-.\n >< ( o (  )\n   /    `-'\n\n" + name_ + "\nà¥¤ï¿½ï¿½ï¿½ï¿½ï¿½: < à¥¤ï¿½ï¿½ï¿½ >" + "\nï¿½ï¿½ï¿½: " + std::to_string(weight_) +
+               "\næ¥­ï¿½: " + std::to_string(getCost());
     }
 }
