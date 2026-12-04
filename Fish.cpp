@@ -2,22 +2,24 @@
 
 Fish::Fish(const std::string &name, int weight) : name_(name), weight_(weight) {}
 
-std::string Fish::getRarity() const { return "®¡ëç­ ï"; }
+std::string Fish::getRarity() const { return "Ğ¾Ğ±Ñ‹Ñ‡Ğ½Ğ°Ñ"; }
 
 std::string Fish::getName() const { return name_; }
 
-int Fish::getCost() const { return weight_ * 0.5; }
+int Fish::getCost() const { return weight_ / 6; }
 
 int Fish::getWeight() const { return weight_; }
 
 std::string Fish::getInfo() const {
-    if (name_ == "Œ «¥ª") {
-        return "<><\n" + name_ + "\nà¥¤ª®áâì: ®¡ëç­ ï" + "\n¢¥á: " + std::to_string(weight_) + "\næ¥­ : " + std::to_string(cost_);
-    } else if (name_ == "ªã­ì") {
-        return "  ___\n/o  \\/\\\n\\    /\\/\n ???\n\n" + name_ + "\nà¥¤ª®áâì: ®¡ëç­ ï" + "\n¢¥á: " + std::to_string(weight_) +
-               "\næ¥­ : " + std::to_string(cost_);
-    } else if (name_ == "Š à áì") {
-        return "  _____  \n/_ o  \\/ |\n\\_____/\\_|" + name_ + "\nà¥¤ª®áâì: ®¡ëç­ ï" + "\n¢¥á: " + std::to_string(weight_) +
-               "\næ¥­ : " + std::to_string(cost_);
+    if (name_ == "ĞœĞ°Ğ»ĞµĞº") {
+        return "<><\n" + name_ + "\nÑ€ĞµĞ´ĞºĞ¾ÑÑ‚ÑŒ: Ğ¾Ğ±Ñ‹Ñ‡Ğ½Ğ°Ñ" + "\nĞ²ĞµÑ: " + std::to_string(weight_) + "\nÑ†ĞµĞ½Ğ°: " + std::to_string(getCost());
+    } else if (name_ == "ĞĞºÑƒĞ½ÑŒ") {
+        return " ___\n/o  \\/\\\n\\   /\\/\n ???\n\n" + name_ + "\nÑ€ĞµĞ´ĞºĞ¾ÑÑ‚ÑŒ: Ğ¾Ğ±Ñ‹Ñ‡Ğ½Ğ°Ñ" + "\nĞ²ĞµÑ: " + std::to_string(weight_) +
+               "\nÑ†ĞµĞ½Ğ°: " + std::to_string(getCost());
+    } else if (name_ == "ĞšĞ°Ñ€Ğ°ÑÑŒ") {
+        return "  _____  \n/_ o  \\/ |\n\\_____/\\_|" + name_ + "\nÑ€ĞµĞ´ĞºĞ¾ÑÑ‚ÑŒ: Ğ¾Ğ±Ñ‹Ñ‡Ğ½Ğ°Ñ" + "\nĞ²ĞµÑ: " + std::to_string(weight_) +
+               "\nÑ†ĞµĞ½Ğ°: " + std::to_string(getCost());
+    } else {
+        return "nothing";
     }
 }
